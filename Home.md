@@ -19,3 +19,13 @@ Welcome to the team4 capstone project.
 ## AI Technologies Overview.
 
 Artificial Intelligence encompasses various technologies, including machine learning, computer vision, and data analytics. These tools enable retailers to analyze customer behavior and detect suspicious activities, thereby enhancing security protocols within supermarkets.
+
+![image](https://github.com/user-attachments/assets/005d4bee-873f-48d6-943e-b142dae29742)
+
+## Real-Time Surveillance Systems:
+
+AI-powered surveillance systems utilize advanced computer vision to monitor store activities in real time. These systems can identify suspicious behavior
+and alert staff immediately, significantly reducing the chances of theft occurring without detection.
+
+
+
