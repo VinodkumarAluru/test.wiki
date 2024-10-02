@@ -5,3 +5,5 @@
 
 * Supermarket theft is a growing concern, impacting profit margins and overall operational efficiency. Understanding the trends and patterns of theft can 
   help in developing effective strategies. This slide discusses the statistics and factors contributing to this issue
+
+![image](https://github.com/user-attachments/assets/653c3ac1-0364-43f6-a7c9-45080939d09b)
