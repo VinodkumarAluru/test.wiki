@@ -29,6 +29,12 @@ and alert staff immediately, significantly reducing the chances of theft occurri
 
 ![image](https://github.com/user-attachments/assets/482a8d64-2be9-4587-981d-4ed8a13830d5)
 
+## Customer Behavior Analysis:
+
+AI tools can analyze customer behavior patterns to identify unusual activities. By leveraging data analytics, retailers can predict potential theft scenarios and take preventive measures, enhancing the overall security environment in supermarkets.
+
+
+
 
 
 
