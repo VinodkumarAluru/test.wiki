@@ -27,5 +27,8 @@ Artificial Intelligence encompasses various technologies, including machine lear
 AI-powered surveillance systems utilize advanced computer vision to monitor store activities in real time. These systems can identify suspicious behavior
 and alert staff immediately, significantly reducing the chances of theft occurring without detection.
 
+![image](https://github.com/user-attachments/assets/482a8d64-2be9-4587-981d-4ed8a13830d5)
+
+
 
 
