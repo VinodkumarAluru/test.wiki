@@ -8,6 +8,7 @@ Welcome to the team4 capstone project.
 
 * In today's retail environment, security is paramount. This presentation explores how AI technologies are transforming the landscape of supermarket theft prevention. We will examine the challenges faced and the innovative solutions that AI offers to enhance overall security measures.
 
+[View Project Description in PDF](https://github.com/htmw/2024FVisionaryTechs/blob/main/Documents/Project%20Description/DestinEase%20Project%20Description.pdf) | [Download Project Description in Docx](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Project%20Description/DestinEase%20Project%20Description.docx)
 
 
 ***
