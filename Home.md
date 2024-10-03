@@ -22,7 +22,7 @@ Welcome to the team4 capstone project.
   </tr>
   <tr>
     <td align="center" valign="center"><img src="https://github.com/VinodkumarAluru/test/blob/main/wiki_ima/test2.jpeg" width="250"><br /> Mahindra Singh Dhoni(<a href="mailto:student pace email id">mahi@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Photos/Shiva.jpeg" width="250"><br />nnndhh(<a href="mailto:student pace email id">@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/a32e76b6-0f2c-4f3b-a8e1-b2f7be59d02a" width="250"><br />nnndhh(<a href="mailto:student pace email id">@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Photos/Srija.jpeg" width="250"><br />kkkkkk(<a href="mailto:student pace email id">@pace.edu</a>)</td> 
   </tr>
 </table>
