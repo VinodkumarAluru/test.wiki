@@ -8,7 +8,7 @@ Welcome to the team4 capstone project.
 
 * In today's retail environment, security is paramount. This presentation explores how AI technologies are transforming the landscape of supermarket theft prevention. We will examine the challenges faced and the innovative solutions that AI offers to enhance overall security measures.
 
-## **Team members.**
+
 
 ***
 
@@ -16,14 +16,14 @@ Welcome to the team4 capstone project.
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/VinodkumarAluru/test/blob/main/wiki_ima/test1.jpeg" width="250"><br />Vinod Kumar Aluru(<a href="mailto:student pace email id">VA78913N@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/VinodkumarAluru/test/blob/main/wiki_ima/t3.jpeg" width="250"><br />Srinadh Sri(<a href="mailto:student pace email id">sk85408n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/VinodkumarAluru/test/blob/main/wiki_ima/t4.jpeg" width="250"><br />Praharsha Reddy(<a href="mailto:student pace email id">mv47402n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/VinodkumarAluru/test/blob/main/wiki_ima/test1.jpeg" width="350"><br />Vinod Kumar Aluru(<a href="mailto:student pace email id">VA78913N@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/VinodkumarAluru/test/blob/main/wiki_ima/t3.jpeg" width="350"><br />Srinadh Sri(<a href="mailto:student pace email id">sk85408n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/VinodkumarAluru/test/blob/main/wiki_ima/t4.jpeg" width="350"><br />Praharsha Reddy(<a href="mailto:student pace email id">mv47402n@pace.edu</a>)</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/VinodkumarAluru/test/blob/main/wiki_ima/test2.jpeg" width="250"><br /> Mahindra Singh Dhoni(<a href="mailto:student pace email id">mahi@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/a32e76b6-0f2c-4f3b-a8e1-b2f7be59d02a" width="250"><br />nnndhh(<a href="mailto:student pace email id">@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Photos/Srija.jpeg" width="250"><br />kkkkkk(<a href="mailto:student pace email id">@pace.edu</a>)</td> 
+    <td align="center" valign="center"><img src="https://github.com/VinodkumarAluru/test/blob/main/wiki_ima/test2.jpeg" width="350"><br /> Mahindra Singh Dhoni(<a href="mailto:student pace email id">mahi@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/a32e76b6-0f2c-4f3b-a8e1-b2f7be59d02a" width="350"><br />virat(<a href="mailto:student pace email id">kohli@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/8b6ec2f0-2641-4d96-bb5f-a3f65fd13e72" width="350"><br />Rohith(<a href="mailto:student pace email id">rohith@pace.edu</a>)</td> 
   </tr>
 </table>
 
