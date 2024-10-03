@@ -6,8 +6,12 @@ Welcome to the team4 capstone project.
 
 # Project Description.
 
-* In today's retail environment, security is paramount. This presentation explores how AI technologies are transforming the landscape of supermarket theft 
-  prevention. We will examine the challenges faced and the innovative solutions that AI offers to enhance overall security measures.
+* In today's retail environment, security is paramount. This presentation explores how AI technologies are transforming the landscape of supermarket theft prevention. We will examine the challenges faced and the innovative solutions that AI offers to enhance overall security measures.
+
+## **Team members.**
+
+https://github.com/VinodkumarAluru/test/blob/main/test1.jpeg  
+
 
 ##  **The Rise of Supermarket Theft**
 
