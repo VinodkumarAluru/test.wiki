@@ -1,12 +1,16 @@
-Welcome to the team4 capstone project.
+Welcome to the Mission Possible capstone project.
 
-# Enhancing Retail Security: The Impact of AI in Preventing Supermarket Theft.
+# Theft Alert: Developing an Intelligent Detection System for Supermarket Security.
 
 ![image](https://github.com/user-attachments/assets/70b02541-06a9-4be6-a4b6-e015bfbac5e5)
 
 # Project Description.
 
-* In today's retail environment, security is paramount. This presentation explores how AI technologies are transforming the landscape of supermarket theft prevention. We will examine the challenges faced and the innovative solutions that AI offers to enhance overall security measures.
+* The Supermarket Theft Detection System is a cutting-edge solution that utilizes advanced computer vision and machine learning algorithms to monitor and 
+ analyze customer behavior, identifying potential theft incidents in real-time. The system integrates with existing CCTV cameras for real-time video 
+ monitoring, detects objects being removed from shelves, and uses facial recognition to identify repeat offenders. It sends real-time alerts to security 
+ personnel via mobile app or email, enabling prompt response to potential theft incidents. Additionally, the system provides detailed analytics on theft 
+ incidents, allowing supermarket managers to identify patterns and trends, and make data-driven decisions to improve security protocols.
 
 [View Project Description in PDF](https://github.com/VinodkumarAluru/test/blob/main/Beemidi_Hw1%20(2).pdf) | [Download Project Description in Docx](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Project%20Description/DestinEase%20Project%20Description.docx)
 
