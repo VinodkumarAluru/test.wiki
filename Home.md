@@ -12,7 +12,7 @@ Welcome to the Mission Possible capstone project.
  personnel via mobile app or email, enabling prompt response to potential theft incidents. Additionally, the system provides detailed analytics on theft 
  incidents, allowing supermarket managers to identify patterns and trends, and make data-driven decisions to improve security protocols.
 
-[View Project Description in PDF](https://github.com/VinodkumarAluru/test/blob/main/Beemidi_Hw1%20(2).pdf) | [Download Project Description in Docx](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Project%20Description/DestinEase%20Project%20Description.docx)
+[View Project Description in PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Supermarket%20Security%20Project%20Description.docx) | [Download Project Description in Docx](https://github.com/htmw/2024F-Team4/blob/main/Docs/Supermarket%20Security%20Project%20Description.docx)
 
 
 ***
