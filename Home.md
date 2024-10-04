@@ -34,52 +34,80 @@ Welcome to the Mission Possible capstone project.
 
 ***
 
-
-##  **The Rise of Supermarket Theft**
-
-* Supermarket theft is a growing concern, impacting profit margins and overall operational efficiency. Understanding the trends and patterns of theft can 
-  help in developing effective strategies. This slide discusses the statistics and factors contributing to this issue
-
-![image](https://github.com/user-attachments/assets/653c3ac1-0364-43f6-a7c9-45080939d09b)
-
-## AI Technologies Overview.
-
-Artificial Intelligence encompasses various technologies, including machine learning, computer vision, and data analytics. These tools enable retailers to analyze customer behavior and detect suspicious activities, thereby enhancing security protocols within supermarkets.
-
-![image](https://github.com/user-attachments/assets/005d4bee-873f-48d6-943e-b142dae29742)
-
-## Real-Time Surveillance Systems:
-
-AI-powered surveillance systems utilize advanced computer vision to monitor store activities in real time. These systems can identify suspicious behavior
-and alert staff immediately, significantly reducing the chances of theft occurring without detection.
-
-![image](https://github.com/user-attachments/assets/482a8d64-2be9-4587-981d-4ed8a13830d5)
-
-## Customer Behavior Analysis:
-
-AI tools can analyze customer behavior patterns to identify unusual activities. By leveraging data analytics, retailers can predict potential theft scenarios and take preventive measures, enhancing the overall security environment in supermarkets.
-
-![image](https://github.com/user-attachments/assets/874efac7-e67a-474f-a4e7-bc0e8c5318ad)
-
-## Integration with Inventory Management
-
-![image](https://github.com/user-attachments/assets/7ceb8b37-5225-4914-a87c-089c62697e36)
-
-Integrating AI with inventory management systems allows for real-time tracking of products. This ensures that discrepancies can be addressed promptly, and it helps in minimizing losses due to theft, thus improving the bottom line.
-
-## Case Studies of Success
-
-Several supermarkets have successfully implemented AI solutions to combat theft. This slide highlights case studies demonstrating the effectiveness of these technologies in reducing theft rates and improving overall store security.
-
-                                              ## Conclusion and Future Outlook:
-
-AI is revolutionizing the way supermarkets approach theft prevention. As technology continues to evolve, we can expect even more sophisticated solutions that will further enhance retail security. Retailers must stay ahead of the curve to protect their assets effectively.
+# Project Design.
+An overview of how you are going to implement this project goes here
 
 
-                                                   Thanks!
+# Languages and Tools
 
+## Programming Languages and Frameworks
 
+<table style="width:100%; text-align:center;">
+  <tr>
+    <td>
+      <img src="https://github.com/user-attachments/assets/f46b380d-0ed5-4e9f-bb47-7afebe547b26" width="96" alt="HTML5 Icon">
+      <p>HTML5</p>
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/30553590-7bf5-411b-ae1e-af4e210ca9ef" width="96" alt="CSS Icon">
+      <p>CSS</p>
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/d619411d-7e99-4693-a78b-8fc8e402e16e" width="96" alt="JavaScript Icon">
+      <p>JavaScript</p>
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/9a59a845-25fe-40c1-9771-c2481a20c749" width="96" alt="React Icon">
+      <p>React</p>
+    </td>
+  </tr>
+</table>
 
+## Libraries
 
+<table style="width:100%; text-align:center;">
+  <tr>
+    <td>
+      <img src="https://github.com/user-attachments/assets/cdfb72de-1789-437a-b0e1-cf8eec061890" width="96" alt="Vite Icon">
+      <p>Vite</p>
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/952361c2-2b4a-4c69-8b62-429026d9587a" width="96" alt="Hugging Face Icon">
+      <p>Hugging Face</p>
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/9a59a845-25fe-40c1-9771-c2481a20c749" width="96" alt="MaterialUI Icon">
+      <p>MaterialUI</p>
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/952361c2-2b4a-4c69-8b62-429026d9587a" width="96" alt="Tailwind CSS Icon">
+      <p>Tailwind CSS</p>
+    </td>
+  </tr>
+</table>
 
+## Tools
 
+<table style="width:100%; text-align:center;">
+  <tr>
+    <td>
+      <img src="https://github.com/user-attachments/assets/6c7fa6fb-41d1-49ff-9706-6a7cada02371" width="96" alt="GitHub Icon">
+      <p>GitHub</p>
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/f47f4da2-8e48-4cd1-9554-e1f7e61fe11d" width="96" alt="VS Code Icon">
+      <p>VS Code</p>
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/faf986f2-7646-4046-91e6-17d83bbaeedc" width="96" alt="Figma Icon">
+      <p>Figma</p>
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/952361c2-2b4a-4c69-8b62-429026d9587a" width="96" alt="Jira Icon">
+      <p>Jira</p>
+    </td>
+  </tr>
+</table>
+
+***
+# CS691 - Fall 2024 Deliverables
